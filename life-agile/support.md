@@ -25,4 +25,4 @@ info@busit-is.com
 
 [ライフアジャイル プライバシーポリシー](privacy.html)
 
-運営者：清水裕大
+運営者：Yudai Shimizu
